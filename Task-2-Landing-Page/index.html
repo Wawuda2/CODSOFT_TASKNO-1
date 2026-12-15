@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Women's Fashion House</title>
+
+    <style>
+ 
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --teal: #243B36;
+            --sand: #D6A77A;
+            --ivory: #F4EFE7;
+            --terracotta: #A85D45;
+            --charcoal: #292B29;
+            --white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--ivory);
+            color: var(--charcoal);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+
+        header {
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 100;
+            padding: 22px 7%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(36, 59, 54, 0.92);
+        }
+
+        .logo {
+            color: var(--ivory);
+            font-size: 29px;
+            font-weight: 700;
+            letter-spacing: 5px;
+        }
+
+        .logo span {
+            color: var(--sand);
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        nav a {
+            color: var(--white);
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--sand);
+        }
+
+        .nav-button {
+            border: 1px solid var(--sand);
+            padding: 10px 18px;
+            color: var(--sand);
+        }
+
+        .nav-button:hover {
+            background: var(--sand);
+            color: var(--teal);
+        }
+
+       
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 150px 10% 80px;
+
+            background:
+                linear-gradient(
+                    rgba(25, 30, 27, 0.45),
+                    rgba(25, 30, 27, 0.65)
+                ),
+                url("images/homepage-model.jpg");
+
+            background-size: cover;
+            background-position: center 30%;
+            background-repeat: no-repeat;
+
+            color: var(--white);
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero-label {
+            color: var(--sand);
+            letter-spacing: 5px;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: Georgia, serif;
+            font-size: clamp(48px, 7vw, 82px);
+            font-weight: 400;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: var(--sand);
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 16px;
+            max-width: 480px;
+            margin-bottom: 35px;
+            color: #F1EDE7;
+        }
+
+        .main-button {
+            display: inline-block;
+            background: var(--terracotta);
+            color: var(--white);
+            padding: 15px 30px;
+            letter-spacing: 1px;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .main-button:hover {
+            background: var(--sand);
+            color: var(--teal);
+            transform: translateY(-3px);
+        }
+
+        
+
+        section {
+            padding: 90px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-heading small {
+            color: var(--terracotta);
+            letter-spacing: 4px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .section-heading h2 {
+            font-family: Georgia, serif;
+            font-size: 42px;
+            font-weight: 400;
+            color: var(--teal);
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            max-width: 600px;
+            margin: auto;
+            color: #777;
+            font-size: 14px;
+        }
+
+       
+
+        .about {
+            background: var(--ivory);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .about-image {
+            height: 480px;
+            overflow: hidden;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-content small {
+            color: var(--terracotta);
+            letter-spacing: 4px;
+            font-weight: 600;
+        }
+
+        .about-content h2 {
+            font-family: Georgia, serif;
+            font-size: 43px;
+            font-weight: 400;
+            line-height: 1.2;
+            color: var(--teal);
+            margin: 18px 0;
+        }
+
+        .about-content p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+       
+
+        .collections {
+            background: #FFFFFF;
+        }
+
+        .fashion-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .fashion-card {
+            background: var(--ivory);
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .fashion-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.10);
+        }
+
+        .fashion-card img {
+            height: 340px;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .fashion-card:hover img {
+            transform: scale(1.04);
+        }
+
+        .card-content {
+            padding: 23px 18px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            font-family: Georgia, serif;
+            font-size: 24px;
+            font-weight: 400;
+            color: var(--teal);
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            color: #777;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .text-link {
+            color: var(--terracotta);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            border-bottom: 1px solid var(--terracotta);
+            padding-bottom: 5px;
+        }
+
+       
+
+        .official {
+            background: var(--teal);
+            color: var(--white);
+        }
+
+        .official .section-heading h2 {
+            color: var(--ivory);
+        }
+
+        .official .section-heading p {
+            color: #D6DCD7;
+        }
+
+        .official-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .official-image {
+            height: 530px;
+            overflow: hidden;
+        }
+
+        .official-image img {
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .official-content h3 {
+            font-family: Georgia, serif;
+            font-size: 34px;
+            font-weight: 400;
+            color: var(--sand);
+            margin-bottom: 20px;
+        }
+
+        .official-content p {
+            color: #E0E5E0;
+            margin-bottom: 18px;
+            font-size: 15px;
+        }
+
+        .official-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .official-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+            font-size: 14px;
+        }
+
+        .official-list li::before {
+            content: "✦ ";
+            color: var(--sand);
+            margin-right: 8px;
+        }
+
+       
+        .jewellery {
+            background: var(--ivory);
+        }
+
+        .jewellery-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .jewellery-card {
+            background: var(--white);
+            overflow: hidden;
+        }
+
+        .jewellery-card img {
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .jewellery-content {
+            text-align: center;
+            padding: 28px;
+        }
+
+        .jewellery-content h3 {
+            font-family: Georgia, serif;
+            font-size: 29px;
+            color: var(--teal);
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+
+        .jewellery-content p {
+            color: #777;
+            font-size: 14px;
+        }
+
+       
+
+        .statement {
+            background: var(--terracotta);
+            text-align: center;
+            color: var(--white);
+            padding: 85px 10%;
+        }
+
+        .statement small {
+            letter-spacing: 5px;
+            font-size: 12px;
+        }
+
+        .statement h2 {
+            font-family: Georgia, serif;
+            font-size: clamp(32px, 5vw, 52px);
+            font-weight: 400;
+            margin: 20px 0;
+        }
+
+        .statement p {
+            max-width: 650px;
+            margin: auto;
+            font-size: 15px;
+            color: #F8E8E1;
+        }
+
+        
+        .contact {
+            background: var(--white);
+            text-align: center;
+        }
+
+        .contact-details {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 45px;
+            margin-top: 35px;
+        }
+
+        .contact-item h3 {
+            color: var(--teal);
+            font-family: Georgia, serif;
+            font-size: 20px;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+
+        .contact-item p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        
+
+        footer {
+            background: var(--teal);
+            color: var(--ivory);
+            padding: 45px 8% 25px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 27px;
+            letter-spacing: 5px;
+            font-weight: 700;
+        }
+
+        .footer-logo span {
+            color: var(--sand);
+        }
+
+        footer p {
+            font-size: 13px;
+            color: #D5DDD7;
+            margin: 15px 0;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 25px 0;
+        }
+
+        .footer-links a {
+            color: var(--ivory);
+            font-size: 13px;
+        }
+
+        .footer-links a:hover {
+            color: var(--sand);
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 20px;
+            margin-top: 25px;
+            font-size: 12px;
+        }
+
+        
+
+        @media (max-width: 1000px) {
+            nav {
+                gap: 15px;
+            }
+
+            nav a {
+                font-size: 11px;
+            }
+
+            .fashion-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+            header {
+                padding: 18px 5%;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 25px;
+            }
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px 18px;
+            }
+
+            nav a {
+                font-size: 10px;
+            }
+
+            .nav-button {
+                padding: 7px 11px;
+            }
+
+            .hero {
+                min-height: 90vh;
+                padding: 170px 7% 65px;
+                background-position: center;
+            }
+
+            .hero h1 {
+                font-size: 49px;
+            }
+
+            section {
+                padding: 65px 6%;
+            }
+
+            .section-heading h2 {
+                font-size: 34px;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .about-image {
+                height: 350px;
+            }
+
+            .about-content h2 {
+                font-size: 35px;
+            }
+
+            .fashion-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .fashion-card img {
+                height: 390px;
+            }
+
+            .official-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .official-image {
+                height: 390px;
+            }
+
+            .jewellery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .jewellery-card img {
+                height: 300px;
+            }
+
+            .contact-details {
+                flex-direction: column;
+                gap: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+
+        <a href="#home" class="logo">
+            VE<span>L</span>ORA
+        </a>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#collections">COLLECTIONS</a>
+            <a href="#official">OFFICIAL WEAR</a>
+            <a href="#jewellery">JEWELLERY</a>
+            <a href="#contact" class="nav-button">CONTACT</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HOMEPAGE -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                VELORA WOMEN'S FASHION HOUSE
+            </div>
+
+            <h1>
+                Own Every <span>Room.</span>
+            </h1>
+
+            <p>
+                Discover fashion that speaks before you do.
+                From effortless streetwear to sophisticated
+                corporate outfits, VELORA brings confidence,
+                elegance and individuality into every look.
+            </p>
+
+            <a href="#collections" class="main-button">
+                EXPLORE COLLECTIONS
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT VELORA -->
+
+    <section class="about" id="about">
+
+        <div class="about-image">           
+            <img src="images/homepage-model.jpg"
+                 alt="VELORA women's fashion">
+
+        </div>
+
+        <div class="about-content">
+
+            <small>OUR STORY</small>
+
+            <h2>
+                Fashion that reflects who you are.
+            </h2>
+
+            <p>
+                VELORA is a women's fashion house created
+                for women who appreciate style, confidence
+                and individuality.
+            </p>
+
+            <p>
+                Our collections bring together contemporary
+                streetwear, everyday casual pieces, elegant
+                official outfits and sophisticated corporate
+                fashion.
+            </p>
+
+            <p>
+                We believe that the right outfit is completed
+                by the right details. That is why we also
+                celebrate beautiful gold and silver jewellery
+                that complements every look.
+            </p>
+
+            <a href="#collections" class="main-button">
+                DISCOVER VELORA
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FASHION COLLECTIONS -->
+
+    <section class="collections" id="collections">
+
+        <div class="section-heading">
+
+            <small>EXPLORE OUR STYLE</small>
+
+            <h2>Our Collections</h2>
+
+            <p>
+                Four different expressions of style.
+                One destination for the modern woman.
+            </p>
+
+        </div>
+
+
+        <div class="fashion-grid">
+
+
+            <!-- STREETWEAR -->
+
+            <article class="fashion-card">
+
+                <img src="images/streetwear.jpg"
+                     alt="Women's streetwear collection">
+
+                <div class="card-content">
+
+                    <h3>Streetwear</h3>
+
+                    <p>
+                        Bold everyday fashion.
+                        Oversized jackets, stylish trousers,
+                        sneakers and statement accessories.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        EXPLORE STYLE
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CASUAL WEAR -->
+
+            <article class="fashion-card">
+
+                <img src="images/casual-wear.jpg"
+                     alt="Women's casual wear collection">
+
+                <div class="card-content">
+
+                    <h3>Casual Wear</h3>
+
+                    <p>
+                        Effortless everyday outfits.
+                        Beautiful blouses, jeans, skirts,
+                        dresses and comfortable essentials.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        EXPLORE STYLE
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- OFFICIAL WEAR -->
+
+            <article class="fashion-card">
+
+                <img src="images/official-wear.jpg"
+                     alt="Women's official suit and tie outfits">
+
+                <div class="card-content">
+
+                    <h3>Official Wear</h3>
+
+                    <p>
+                        Tailored suits, elegant blouses,
+                        formal trousers, shirts and
+                        sophisticated neckties.
+                    </p>
+
+                    <a href="#official" class="text-link">
+                        EXPLORE STYLE
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- CORPORATE WEAR -->
+
+            <article class="fashion-card">
+
+                <img src="images/corporate-wear.jpg"
+                     alt="Women's corporate fashion collection">
+
+                <div class="card-content">
+
+                    <h3>Corporate Wear</h3>
+
+                    <p>
+                        Refined professional outfits.
+                        Matching suits, structured blouses,
+                        formal dresses and polished accessories.
+                    </p>
+
+                    <a href="#official" class="text-link">
+                        EXPLORE STYLE
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- OFFICIAL WEAR FEATURE -->
+
+    <section class="official" id="official">
+
+        <div class="section-heading">
+
+            <small>THE POWER OF ELEGANCE</small>
+
+            <h2>Officially Her.</h2>
+
+            <p>
+                Tailored to make a statement.
+                Styled to express confidence.
+            </p>
+
+        </div>
+
+
+        <div class="official-grid">
+
+            <div class="official-image">
+
+                <img src="images/official-wear.jpg"
+                     alt="Elegant women's tailored suit with tie">
+
+            </div>
+
+
+            <div class="official-content">
+
+                <h3>The Art of Power Dressing</h3>
+
+                <p>
+                    Discover a collection of sophisticated
+                    women's suits designed around clean
+                    tailoring and timeless details.
+                </p>
+
+                <p>
+                    From structured blazers and perfectly
+                    tailored trousers to elegant blouses,
+                    crisp shirts and stylish neckties,
+                    every piece brings together professionalism
+                    and personal style.
+                </p>
+
+                <ul class="official-list">
+
+                    <li>Matching blazer and trouser sets</li>
+
+                    <li>Elegant formal blouses and shirts</li>
+
+                    <li>Stylish neckties and coordinated accessories</li>
+
+                    <li>Gold and silver jewellery combinations</li>
+
+                    <li>Formal watches, earrings and necklaces</li>
+
+                </ul>
+
+                <a href="#jewellery" class="main-button">
+                    COMPLETE THE LOOK
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JEWELLERY SECTION -->
+
+    <section class="jewellery" id="jewellery">
+
+        <div class="section-heading">
+
+            <small>THE PERFECT FINISH</small>
+
+            <h2>Details That Define You</h2>
+
+            <p>
+                Complete your outfits with carefully
+                selected jewellery and accessories.
+            </p>
+
+        </div>
+
+
+        <div class="jewellery-grid">
+
+
+            <!-- GOLD JEWELLERY -->
+
+            <article class="jewellery-card">
+
+                <img src="images/gold-jewellery.jpg"
+                     alt="Gold jewellery collection">
+
+                <div class="jewellery-content">
+
+                    <h3>Golden Elegance</h3>
+
+                    <p>
+                        Gold necklaces, delicate bracelets,
+                        earrings, rings and watches that
+                        bring warmth and elegance to every outfit.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- SILVER JEWELLERY -->
+
+            <article class="jewellery-card">
+
+                <img src="images/silver-jewellery.jpg"
+                     alt="Silver jewellery collection">
+
+                <div class="jewellery-content">
+
+                    <h3>Silver Sophistication</h3>
+
+                    <p>
+                        Silver accessories, statement earrings,
+                        elegant necklaces, rings and bracelets
+                        for a polished modern finish.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- BRAND STATEMENT -->
+
+    <section class="statement">
+
+        <small>THE VELORA WOMAN</small>
+
+        <h2>
+            Your Style. Your Identity. Your Presence.
+        </h2>
+
+        <p>
+            Whether you are dressing for the streets,
+            a casual day out, an important meeting or
+            a formal occasion, VELORA celebrates every
+            version of the woman you are.
+        </p>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+
+            <small>LET'S CONNECT</small>
+
+            <h2>Discover VELORA</h2>
+
+            <p>
+                Have a question about our collections?
+                We would love to hear from you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-details">
+
+            <div class="contact-item">
+
+                <h3>Email</h3>
+
+                <p>hello@velorafashion.com</p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Instagram</h3>
+
+                <p>@velorafashion</p>
+
+            </div>
+
+
+            <div class="contact-item">
+
+                <h3>Location</h3>
+
+                <p>Nairobi, Kenya</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            VE<span>L</span>ORA
+        </div>
+
+        <p>
+            Women's Fashion House
+        </p>
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#collections">Collections</a>
+
+            <a href="#official">Official Wear</a>
+
+            <a href="#jewellery">Jewellery</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+        <div class="copyright">
+
+            &copy; 2026 VELORA Fashion House.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
