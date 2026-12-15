@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NANCY WAWUDA KINDOCHIMU | Personal Portfolio</title>
+
+
+<style>
+:root{--white:#fffdf8;--cream:#f3ebdd;--orange:#d97736;--dark:#29241f;--muted:#756d64;--line:#e8dfd2}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,sans-serif;background:var(--white);color:var(--dark);line-height:1.7}a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:18px 7%;background:rgba(255,253,248,.97);border-bottom:1px solid var(--line)}
+.logo{font: bold 25px Georgia,serif}.logo span{color:var(--orange)}.logo small{display:block;font:10px Arial;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:20px}nav a{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}nav a:hover{color:var(--orange)}
+.hero{min-height:550px;padding:75px 10%;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px;background:var(--cream)}
+.eyebrow{color:#b95d25;font-size:11px;font-weight:bold;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px}
+h1{font:500 clamp(42px,6vw,72px)/1.08 Georgia,serif;margin-bottom:20px}h1 span{color:var(--orange)}.hero p.copy{max-width:540px;color:#62594f;margin-bottom:28px}
+.button{display:inline-block;background:var(--orange);border:1px solid var(--orange);padding:12px 24px;color:white;font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;transition:.2s}.button:hover{background:transparent;color:#b95d25}
+.hero-photo{height:400px;width:min(100%,360px);justify-self:center;padding:12px;border:1px solid #c68a60;box-shadow:0 16px 45px #36271914}.hero-photo img,.about-photo img{width:100%;height:100%;object-fit:cover}
+section.content{padding:90px 10%}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:center}.about-photo{height:370px;padding:12px;background:var(--cream);border:1px solid var(--line)}.about-text p{color:var(--muted);margin-bottom:16px}.about-text .lead{font-size:18px;color:var(--dark)}
+h2{font:500 clamp(32px,4vw,43px)/1.2 Georgia,serif}.line{display:block;width:52px;height:3px;background:var(--orange);margin:15px 0 22px}.intro{max-width:650px;color:var(--muted);margin-bottom:35px}
+.skills{background:var(--cream)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.skill,.contact-card{padding:24px;background:var(--white);border:1px solid var(--line)}.num{font:25px Georgia;color:var(--orange)}h3{font:20px Georgia;margin:10px 0}.skill p,.project p,.contact-card p,.contact-card a{font-size:13px;color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.project{border:1px solid var(--line);box-shadow:0 8px 25px #3627190a}.cover{height:180px;display:grid;place-items:center;color:white;font:22px Georgia;letter-spacing:1px}.one{background:linear-gradient(135deg,#a95f35,#e0a46c)}.two{background:linear-gradient(135deg,#716451,#c5ad8d)}.three{background:linear-gradient(135deg,#51443a,#a88b70)}.project-body{padding:22px}.tag{display:inline-block;margin-top:15px;color:#b95d25;font-size:10px;font-weight:bold;letter-spacing:1px}
+.resume{padding:50px 10%;background:var(--dark);color:var(--white);display:flex;align-items:center;justify-content:space-between;gap:25px}.resume p{color:#d4c9bc}.resume h2{margin-bottom:8px}
+.contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-card{text-align:center}.symbol{font-size:25px;color:var(--orange)}
+footer{padding:25px 10%;background:#201c18;color:#d9d0c6;display:flex;justify-content:space-between;gap:15px;font-size:12px}footer strong{font: bold 17px Georgia;color:white}footer a{color:#e7a16f}
+@media(max-width:900px){header{align-items:flex-start;flex-direction:column}.hero{padding:60px 7%}.content{padding:70px 7%}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){header{position:static}nav{gap:10px 15px}nav a{font-size:10px}.hero{grid-template-columns:1fr;padding:50px 7%}.hero-photo{height:330px;width:min(100%,310px)}.about{grid-template-columns:1fr}.grid,.projects,.contact-grid{grid-template-columns:1fr}.resume,footer{align-items:flex-start;flex-direction:column}}
+
+/* PROJECT IMAGES */
+.project-image {
+    width: 100%;
+    height: 210px;
+    overflow: hidden;
+    background: #f3ebdd;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.project:hover .project-image img {
+    transform: scale(1.05);
+}
+.project {
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--white);
+    box-shadow: 0 8px 25px rgba(54,39,25,0.06);
+}
+</style>
+
+
+</head>
+<body>
+<header id="home">
+<a class="logo" href="#home">NANCY <span>KINDOCHIMU.</span><small>Personal Portfolio</small></a>
+<nav aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+<div><p class="eyebrow">Welcome to my portfolio</p><h1>Thoughtful work.<br><span>Creative ideas.</span></h1>
+<p class="copy">Hello, I'm <b>NANCY WAWUDA KINDOCHIMU</b>. I am an undergraduate student and aspiring web developer interested in technology, design and creating meaningful digital experiences.</p>
+<a class="button" href="#contact">Let's Connect</a></div>
+<div class="hero-photo"><img src="images/profile.jpg" alt="Portrait of Your Name"></div>
+</section>
+<section class="content about" id="about">
+<div class="about-photo"><img src="images/profile.jpg" alt="Your profile photograph"></div>
+<div class="about-text"><p class="eyebrow">A little about me</p><h2>About Me</h2><span class="line"></span>
+<p class="lead">I am a motivated student with a passion for learning, creativity and technology.</p>
+<p>I enjoy exploring how websites and other digital designs are designed and developed, and how digital tools solve everyday problems. I am building my knowledge of HTML, CSS and information technology while strengthening my communication, problem-solving and creative skills.</p>
+<p>My goal is to keep learning, gain practical experience and create digital work that is useful, accessible and visually appealing.</p>
+<a class="button" href="#projects">Explore My Work</a></div>
+</section>
+<section class="content skills" id="skills"><p class="eyebrow">My capabilities</p><h2>Skills &amp; Expertise</h2><span class="line"></span><p class="intro">A selection of skills I am developing through learning and practical projects.</p>
+<div class="grid">
+<article class="skill"><span class="num">01</span><h3>HTML</h3><p>Creating structured and accessible web pages.</p></article>
+
+<article class="skill"><span class="num">02</span><h3>CSS</h3><p>Styling layouts, typography, colours and responsive pages.</p></article>
+
+<article class="skill"><span class="num">03</span><h3>Web Design</h3><p>Planning clean, attractive and user-friendly interfaces.</p></article>
+
+<article class="skill"><span class="num">04</span><h3>CANVA Graphic Design</h3><p>Learning digital design using a tool called Canva</p></article>
+</div></section>
+
+<section class="content" id="projects"><p class="eyebrow">Selected work</p><h2>My Projects</h2><span class="line"></span><p class="intro">A selection of completed projects.</p>
+
+
+<div class="projects">
+
+    <!-- PROJECT ONE -->
+    <article class="project">
+        <div class="project-image">
+            <img src="images/portfolio.png"
+                 alt="Personal Portfolio Website">
+        </div>
+
+        <div class="project-body">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website presenting my background, skills, projects and contact details.</p>
+            <span class="tag">HTML · CSS</span>
+        </div>
+    </article>
+
+    <!-- PROJECT TWO -->
+    <article class="project">
+        <div class="project-image">
+            <img src="images/flux-designs.png"
+                 alt="Flux Designs Client Management System">
+        </div>
+
+        <div class="project-body">
+            <h3>Graphics Design System</h3>
+            <p>A three-user management system developed for a graphic design business to manage clients, projects, revisions and final asset delivery.</p>
+            <span class="tag">HTML · CSS · PHP · MySQL</span>
+        </div>
+    </article>
+
+    <!-- PROJECT THREE -->
+    <article class="project">
+        <div class="project-image">
+            <img src="images/graphic-design.png"
+                 alt="Graphic Design Showcase">
+        </div>
+
+        <div class="project-body">
+            <h3>Graphic Design Showcase</h3>
+            <p>A collection of creative designs, visual concepts and Canva digital design work.</p>
+            <span class="tag">CANVA · GRAPHIC DESIGN</span>
+        </div>
+    </article>
+
+</div></section>
+<section class="resume" id="resume"><div><p class="eyebrow">Professional profile</p><h2>My Resume</h2><p>Explore my education, skills, experience and achievements.</p></div><a class="button" href="resume.pdf" download>Download Resume PDF</a></section>
+<section class="content contact" id="contact"><p class="eyebrow">Get in touch</p><h2>Contact Me</h2><span class="line"></span><p class="intro">For questions, collaborations or opportunities, feel free to contact me.</p>
+<div class="contact-grid">
+<div class="contact-card"><div class="symbol">@</div><h3>Email</h3><a href="mailto:yourname@example.com">kindochimunancy2@gmail.com</a></div>
+<div class="contact-card"><div class="symbol">☎</div><h3>Phone</h3><a href="tel:+254700000000">+254 706 283 127</a></div>
+<div class="contact-card"><div class="symbol">⌖</div><h3>Location</h3><p>Nairobi, KENYA</p></div>
+</div></section>
+</main>
+<footer><strong>Nancy Wawuda Kindochimu.</strong><p>© 2026 Nancy Wawuda Kindochimu. All rights reserved.</p><a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
